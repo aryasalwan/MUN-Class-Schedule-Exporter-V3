@@ -11,10 +11,15 @@
     "copy-webpack-plugin": "^6.4.1",
     "css-loader": "^6.11.0",
     "file-loader": "^6.2.0",
+    "ics": "^3.8.1",
     "mini-css-extract-plugin": "^0.10.1",
     "size-plugin": "^2.0.2",
     "webpack": "^5.104.1",
     "webpack-cli": "^4.10.0",
     "webpack-merge": "^5.10.0"
+  },
+  "dependencies": {
+    "node-polyfill-webpack-plugin": "^4.1.0",
+    "process": "^0.11.10"
   }
 }
